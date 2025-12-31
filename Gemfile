@@ -43,7 +43,7 @@ gem "thruster", require: false
 gem 'bootstrap', '~> 5.3.0'
 gem 'sassc-rails'
 
-gem 'bcrypt', '3.1.20'
+gem 'bcrypt', '3.1.21'
 
 gem 'jquery-rails'
 gem 'popper_js', '~> 2.11.8'
